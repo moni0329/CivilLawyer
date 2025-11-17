@@ -1,0 +1,674 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aspiring Civil Lawyer | Professional Portfolio</title>
+    <meta name="description" content="Professional e-portfolio of an aspiring civil case lawyer in Sri Lanka, showcasing educational background, skills, and career vision.">
+    <meta property="og:title" content="Aspiring Civil Lawyer Portfolio">
+    <meta property="og:description" content="Professional portfolio showcasing journey towards becoming a renowned civil case lawyer in Sri Lanka">
+    <meta property="og:type" content="website">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --navy: #1e3a5f;
+            --gold: #d4af37;
+            --charcoal: #2c2c2c;
+            --white: #ffffff;
+            --light-gray: #f8f9fa;
+        }
+        
+        body {
+            font-family: 'Inter', sans-serif;
+            scroll-behavior: smooth;
+        }
+        
+        h1, h2, h3 {
+            font-family: 'Playfair Display', serif;
+        }
+        
+        .hero-gradient {
+            background: linear-gradient(135deg, var(--navy) 0%, #2c5282 100%);
+        }
+        
+        .gold-accent {
+            color: var(--gold);
+        }
+        
+        .section-divider {
+            width: 60px;
+            height: 3px;
+            background: var(--gold);
+            margin: 1rem auto;
+        }
+        
+        .card-hover {
+            transition: all 0.3s ease;
+        }
+        
+        .card-hover:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 30px rgba(0,0,0,0.15);
+        }
+        
+        .nav-link {
+            position: relative;
+            transition: color 0.3s ease;
+        }
+        
+        .nav-link::after {
+            content: '';
+            position: absolute;
+            bottom: -2px;
+            left: 0;
+            width: 0;
+            height: 2px;
+            background: var(--gold);
+            transition: width 0.3s ease;
+        }
+        
+        .nav-link:hover::after {
+            width: 100%;
+        }
+        
+        .quote-section {
+            background: linear-gradient(135deg, rgba(30, 58, 95, 0.95) 0%, rgba(44, 82, 130, 0.95) 100%),
+                        url('https://images.unsplash.com/photo-1589829545856-d10d557cf95f?w=1200&q=80');
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+        }
+        
+        .skill-badge {
+            background: linear-gradient(135deg, var(--navy) 0%, #2c5282 100%);
+            transition: all 0.3s ease;
+        }
+        
+        .skill-badge:hover {
+            background: linear-gradient(135deg, #2c5282 0%, var(--navy) 100%);
+            transform: scale(1.05);
+        }
+        
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+        
+        .fade-in-up {
+            animation: fadeInUp 0.8s ease forwards;
+        }
+    </style>
+</head>
+<body class="bg-gray-50">
+    <!-- Navigation -->
+    <nav class="bg-white shadow-md fixed w-full top-0 z-50">
+        <div class="container mx-auto px-6 py-4">
+            <div class="flex justify-between items-center">
+                <div class="flex items-center space-x-2">
+                    <i class="fas fa-balance-scale text-2xl gold-accent"></i>
+                    <span class="text-xl font-bold" style="color: var(--navy);">Legal Portfolio</span>
+                </div>
+                <div class="hidden md:flex space-x-8">
+                    <a href="#about" class="nav-link text-gray-700 hover:text-navy-900">About</a>
+                    <a href="#vision" class="nav-link text-gray-700 hover:text-navy-900">Vision</a>
+                    <a href="#education" class="nav-link text-gray-700 hover:text-navy-900">Education</a>
+                    <a href="#skills" class="nav-link text-gray-700 hover:text-navy-900">Skills</a>
+                    <a href="#achievements" class="nav-link text-gray-700 hover:text-navy-900">Achievements</a>
+                    <a href="#values" class="nav-link text-gray-700 hover:text-navy-900">Values</a>
+                    <a href="#contact" class="nav-link text-gray-700 hover:text-navy-900">Contact</a>
+                </div>
+                <button id="mobile-menu-btn" class="md:hidden">
+                    <i class="fas fa-bars text-2xl" style="color: var(--navy);"></i>
+                </button>
+            </div>
+            <!-- Mobile Menu -->
+            <div id="mobile-menu" class="hidden md:hidden mt-4 pb-4">
+                <a href="#about" class="block py-2 text-gray-700 hover:text-navy-900">About</a>
+                <a href="#vision" class="block py-2 text-gray-700 hover:text-navy-900">Vision</a>
+                <a href="#education" class="block py-2 text-gray-700 hover:text-navy-900">Education</a>
+                <a href="#skills" class="block py-2 text-gray-700 hover:text-navy-900">Skills</a>
+                <a href="#achievements" class="block py-2 text-gray-700 hover:text-navy-900">Achievements</a>
+                <a href="#values" class="block py-2 text-gray-700 hover:text-navy-900">Values</a>
+                <a href="#contact" class="block py-2 text-gray-700 hover:text-navy-900">Contact</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="hero-gradient text-white pt-32 pb-20 mt-16">
+        <div class="container mx-auto px-6 text-center">
+            <div class="fade-in-up">
+                <div class="mb-6">
+                    <img src="https://drive.google.com/file/d/1Lv5Uk6AD4mOQl0ee6CFpcdy3Zx8qfX7j/view?usp=drivesdk" 
+                         alt="Professional Portrait" 
+                         class="w-40 h-40 rounded-full mx-auto border-4 border-gold object-cover shadow-2xl">
+                </div>
+                <h1 class="text-5xl md:text-6xl font-bold mb-4">Monisha Walpitagamage</h1>
+                <p class="text-xl md:text-2xl mb-6 gold-accent font-light">Future Civil Lawyer | Aspiring to Serve Justice in Sri Lanka</p>
+                <p class="text-lg max-w-2xl mx-auto mb-8 opacity-90">
+                    Dedicated to mastering civil law and advocating for justice, fairness, and the rights of individuals.
+                </p>
+                <a href="#contact" class="inline-block bg-gold text-navy px-8 py-3 rounded-full font-semibold hover:bg-yellow-500 transition duration-300 shadow-lg">
+                    Get in Touch
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- About Me Section -->
+    <section id="about" class="py-20 bg-white">
+        <div class="container mx-auto px-6">
+            <div class="text-center mb-12">
+                <h2 class="text-4xl font-bold mb-3" style="color: var(--navy);">About Me</h2>
+                <div class="section-divider"></div>
+            </div>
+            <div class="max-w-4xl mx-auto">
+                <div class="grid md:grid-cols-2 gap-12 items-center">
+                    <div>
+                        <img src="https://images.unsplash.com/photo-1589391886645-d51941baf7fb?w=800&q=80" 
+                             alt="Law and Justice" 
+                             class="rounded-lg shadow-xl">
+                    </div>
+                    <div>
+                        <p class="text-gray-700 text-lg leading-relaxed mb-6">
+                            I am a passionate and dedicated individual with a strong commitment to pursuing a career in civil law. 
+                            My journey towards becoming a civil case lawyer is driven by a deep-seated belief in justice, fairness, 
+                            and the protection of individual rights.
+                        </p>
+                        <p class="text-gray-700 text-lg leading-relaxed mb-6">
+                            Through rigorous academic preparation and continuous self-development, I am building the foundation 
+                            necessary to excel in the legal profession. My goal is to become a trusted advocate who makes a 
+                            meaningful difference in the lives of clients and the broader community in Sri Lanka.
+                        </p>
+                        <div class="flex items-center space-x-4 text-gray-600">
+                            <div class="flex items-center">
+                                <i class="fas fa-map-marker-alt gold-accent mr-2"></i>
+                                <span>Sri Lanka</span>
+                            </div>
+                            <div class="flex items-center">
+                                <i class="fas fa-graduation-cap gold-accent mr-2"></i>
+                                <span>Law Student</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Career Vision Section -->
+    <section id="vision" class="py-20" style="background-color: var(--light-gray);">
+        <div class="container mx-auto px-6">
+            <div class="text-center mb-12">
+                <h2 class="text-4xl font-bold mb-3" style="color: var(--navy);">Career Vision & Future Dream</h2>
+                <div class="section-divider"></div>
+            </div>
+            <div class="max-w-4xl mx-auto">
+                <div class="bg-white rounded-lg shadow-xl p-8 md:p-12 card-hover">
+                    <div class="text-center mb-8">
+                        <i class="fas fa-gavel text-6xl gold-accent mb-4"></i>
+                    </div>
+                    <h3 class="text-2xl font-bold mb-6 text-center" style="color: var(--navy);">
+                        Becoming a Renowned Civil Case Lawyer in Sri Lanka
+                    </h3>
+                    <p class="text-gray-700 text-lg leading-relaxed mb-6">
+                        My ultimate dream is to establish myself as a well-known and respected civil case lawyer in Sri Lanka. 
+                        I envision a career where I can:
+                    </p>
+                    <div class="grid md:grid-cols-2 gap-6">
+                        <div class="flex items-start space-x-3">
+                            <i class="fas fa-check-circle gold-accent text-xl mt-1"></i>
+                            <div>
+                                <h4 class="font-semibold text-navy-900 mb-2">Advocate for Justice</h4>
+                                <p class="text-gray-600">Represent clients with integrity and fight for their rights in civil disputes.</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start space-x-3">
+                            <i class="fas fa-check-circle gold-accent text-xl mt-1"></i>
+                            <div>
+                                <h4 class="font-semibold text-navy-900 mb-2">Build Trust</h4>
+                                <p class="text-gray-600">Earn the trust and respect of clients, colleagues, and the judiciary.</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start space-x-3">
+                            <i class="fas fa-check-circle gold-accent text-xl mt-1"></i>
+                            <div>
+                                <h4 class="font-semibold text-navy-900 mb-2">Contribute to Society</h4>
+                                <p class="text-gray-600">Use my legal expertise to contribute positively to society and uphold the rule of law.</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start space-x-3">
+                            <i class="fas fa-check-circle gold-accent text-xl mt-1"></i>
+                            <div>
+                                <h4 class="font-semibold text-navy-900 mb-2">Continuous Excellence</h4>
+                                <p class="text-gray-600">Strive for excellence in every case and maintain the highest professional standards.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Educational Background Section -->
+    <section id="education" class="py-20 bg-white">
+        <div class="container mx-auto px-6">
+            <div class="text-center mb-12">
+                <h2 class="text-4xl font-bold mb-3" style="color: var(--navy);">Educational Background</h2>
+                <div class="section-divider"></div>
+            </div>
+            <div class="max-w-4xl mx-auto">
+                <div class="space-y-8">
+                    <!-- Education Item 1 -->
+                    <div class="bg-white border-l-4 border-gold p-6 rounded-r-lg shadow-lg card-hover">
+                        <div class="flex items-start space-x-4">
+                            <div class="bg-navy text-white rounded-full p-3">
+                                <i class="fas fa-university text-2xl"></i>
+                            </div>
+                            <div class="flex-1">
+                                <h3 class="text-xl font-bold mb-2" style="color: var(--navy);">Bachelor of Laws (LLB)</h3>
+                                <p class="text-gray-600 mb-2">Open University of Sri Lanka | Expected Graduation: 2027</p>
+                                <p class="text-gray-700">
+                                    Pursuing comprehensive legal education with focus on civil law, constitutional law, 
+                                    contract law, and legal procedures relevant to civil litigation.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Education Item 2 -->
+                    <div class="bg-white border-l-4 border-gold p-6 rounded-r-lg shadow-lg card-hover">
+                        <div class="flex items-start space-x-4">
+                            <div class="bg-navy text-white rounded-full p-3">
+                                <i class="fas fa-school text-2xl"></i>
+                            </div>
+                            <div class="flex-1">
+                                <h3 class="text-xl font-bold mb-2" style="color: var(--navy);">B.Sc. (Honors) degree in Applied Sciences</h3>
+                                <p class="text-gray-600 mb-2">Rajarata University of Sri Lanka | Expected Graduation: 2026</p>
+                                <p class="text-gray-700">
+                                    Currently pursuing a B.Sc. (Honors) degree in Applied Sciences with a specialization in Physics, developing strong analytical, quantitative, and problem-solving skills. This scientific training enhances my ability to reason logically, evaluate evidence critically, and approach civil law cases with structured and precise thinking.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="py-20" style="background-color: var(--light-gray);">
+        <div class="container mx-auto px-6">
+            <div class="text-center mb-12">
+                <h2 class="text-4xl font-bold mb-3" style="color: var(--navy);">Skills Relevant to Civil Law</h2>
+                <div class="section-divider"></div>
+            </div>
+            <div class="max-w-5xl mx-auto">
+                <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+                    <!-- Skill 1 -->
+                    <div class="skill-badge text-white p-6 rounded-lg text-center">
+                        <i class="fas fa-search text-4xl mb-4 gold-accent"></i>
+                        <h3 class="text-xl font-semibold mb-2">Legal Research</h3>
+                        <p class="text-sm opacity-90">Proficient in conducting thorough legal research and case analysis</p>
+                    </div>
+                    
+                    <!-- Skill 2 -->
+                    <div class="skill-badge text-white p-6 rounded-lg text-center">
+                        <i class="fas fa-pen-fancy text-4xl mb-4 gold-accent"></i>
+                        <h3 class="text-xl font-semibold mb-2">Legal Writing</h3>
+                        <p class="text-sm opacity-90">Strong written communication and legal drafting abilities</p>
+                    </div>
+                    
+                    <!-- Skill 3 -->
+                    <div class="skill-badge text-white p-6 rounded-lg text-center">
+                        <i class="fas fa-comments text-4xl mb-4 gold-accent"></i>
+                        <h3 class="text-xl font-semibold mb-2">Oral Advocacy</h3>
+                        <p class="text-sm opacity-90">Effective communication and persuasive argumentation skills</p>
+                    </div>
+                    
+                    <!-- Skill 4 -->
+                    <div class="skill-badge text-white p-6 rounded-lg text-center">
+                        <i class="fas fa-brain text-4xl mb-4 gold-accent"></i>
+                        <h3 class="text-xl font-semibold mb-2">Critical Thinking</h3>
+                        <p class="text-sm opacity-90">Advanced analytical and problem-solving capabilities</p>
+                    </div>
+                    
+                    <!-- Skill 5 -->
+                    <div class="skill-badge text-white p-6 rounded-lg text-center">
+                        <i class="fas fa-handshake text-4xl mb-4 gold-accent"></i>
+                        <h3 class="text-xl font-semibold mb-2">Negotiation</h3>
+                        <p class="text-sm opacity-90">Skilled in dispute resolution and client representation</p>
+                    </div>
+                    
+                    <!-- Skill 6 -->
+                    <div class="skill-badge text-white p-6 rounded-lg text-center">
+                        <i class="fas fa-heart text-4xl mb-4 gold-accent"></i>
+                        <h3 class="text-xl font-semibold mb-2">Empathy & Ethics</h3>
+                        <p class="text-sm opacity-90">Strong ethical foundation and client-centered approach</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Achievements Section -->
+    <section id="achievements" class="py-20 bg-white">
+        <div class="container mx-auto px-6">
+            <div class="text-center mb-12">
+                <h2 class="text-4xl font-bold mb-3" style="color: var(--navy);">Achievements & Leadership Roles</h2>
+                <div class="section-divider"></div>
+            </div>
+            <div class="max-w-5xl mx-auto">
+                <div class="grid md:grid-cols-2 gap-8">
+                    <!-- Achievement 1 -->
+                    <div class="bg-white border border-gray-200 rounded-lg p-6 shadow-lg card-hover">
+                        <div class="flex items-center mb-4">
+                            <div class="bg-gold text-white rounded-full p-3 mr-4">
+                                <i class="fas fa-trophy text-xl"></i>
+                            </div>
+                            <h3 class="text-xl font-bold" style="color: var(--navy);">Academic Excellence</h3>
+                        </div>
+                        <p class="text-gray-700">
+                            Consistently achieved high academic performance with distinction in key legal subjects 
+                            and maintained a strong GPA throughout educational journey.
+                        </p>
+                    </div>
+                    
+                    <!-- Achievement 2 -->
+                    <div class="bg-white border border-gray-200 rounded-lg p-6 shadow-lg card-hover">
+                        <div class="flex items-center mb-4">
+                            <div class="bg-gold text-white rounded-full p-3 mr-4">
+                                <i class="fas fa-users text-xl"></i>
+                            </div>
+                            <h3 class="text-xl font-bold" style="color: var(--navy);">Leadership Experience</h3>
+                        </div>
+                        <p class="text-gray-700">
+                            Served in leadership positions in student organizations, demonstrating ability to lead, 
+                            organize events, and work collaboratively with diverse groups.
+                        </p>
+                    </div>
+                    
+                    <!-- Achievement 3 -->
+                    <div class="bg-white border border-gray-200 rounded-lg p-6 shadow-lg card-hover">
+                        <div class="flex items-center mb-4">
+                            <div class="bg-gold text-white rounded-full p-3 mr-4">
+                                <i class="fas fa-gavel text-xl"></i>
+                            </div>
+                            <h3 class="text-xl font-bold" style="color: var(--navy);">Moot Court Participation</h3>
+                        </div>
+                        <p class="text-gray-700">
+                            Actively participated in moot court competitions, honing advocacy skills and 
+                            gaining practical experience in legal argumentation and courtroom procedures.
+                        </p>
+                    </div>
+                    
+                    <!-- Achievement 4 -->
+                    <div class="bg-white border border-gray-200 rounded-lg p-6 shadow-lg card-hover">
+                        <div class="flex items-center mb-4">
+                            <div class="bg-gold text-white rounded-full p-3 mr-4">
+                                <i class="fas fa-hands-helping text-xl"></i>
+                            </div>
+                            <h3 class="text-xl font-bold" style="color: var(--navy);">Community Service</h3>
+                        </div>
+                        <p class="text-gray-700">
+                            Engaged in volunteer work and community service initiatives, demonstrating commitment 
+                            to social responsibility and helping those in need of legal awareness.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Professional Values Section -->
+    <section id="values" class="py-20" style="background-color: var(--light-gray);">
+        <div class="container mx-auto px-6">
+            <div class="text-center mb-12">
+                <h2 class="text-4xl font-bold mb-3" style="color: var(--navy);">Professional Values and Ethics</h2>
+                <div class="section-divider"></div>
+            </div>
+            <div class="max-w-4xl mx-auto">
+                <div class="bg-white rounded-lg shadow-xl p-8 md:p-12">
+                    <div class="text-center mb-8">
+                        <img src="https://images.unsplash.com/photo-1436450412740-6b988f486c6b?w=800&q=80" 
+                             alt="Justice and Ethics" 
+                             class="rounded-lg shadow-lg mx-auto mb-6">
+                    </div>
+                    <div class="space-y-6">
+                        <div class="flex items-start space-x-4">
+                            <i class="fas fa-shield-alt text-3xl gold-accent mt-1"></i>
+                            <div>
+                                <h3 class="text-xl font-bold mb-2" style="color: var(--navy);">Integrity</h3>
+                                <p class="text-gray-700">
+                                    Committed to maintaining the highest standards of honesty and ethical conduct 
+                                    in all professional interactions and legal practice.
+                                </p>
+                            </div>
+                        </div>
+                        
+                        <div class="flex items-start space-x-4">
+                            <i class="fas fa-balance-scale text-3xl gold-accent mt-1"></i>
+                            <div>
+                                <h3 class="text-xl font-bold mb-2" style="color: var(--navy);">Justice & Fairness</h3>
+                                <p class="text-gray-700">
+                                    Dedicated to upholding justice and ensuring fair treatment for all clients, 
+                                    regardless of background or circumstances.
+                                </p>
+                            </div>
+                        </div>
+                        
+                        <div class="flex items-start space-x-4">
+                            <i class="fas fa-user-shield text-3xl gold-accent mt-1"></i>
+                            <div>
+                                <h3 class="text-xl font-bold mb-2" style="color: var(--navy);">Client Confidentiality</h3>
+                                <p class="text-gray-700">
+                                    Unwavering commitment to protecting client privacy and maintaining strict 
+                                    confidentiality in all legal matters.
+                                </p>
+                            </div>
+                        </div>
+                        
+                        <div class="flex items-start space-x-4">
+                            <i class="fas fa-star text-3xl gold-accent mt-1"></i>
+                            <div>
+                                <h3 class="text-xl font-bold mb-2" style="color: var(--navy);">Excellence</h3>
+                                <p class="text-gray-700">
+                                    Striving for excellence in every aspect of legal practice through continuous 
+                                    learning, diligence, and dedication to professional growth.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Inspirational Quote Section -->
+    <section class="quote-section py-20 text-white">
+        <div class="container mx-auto px-6 text-center">
+            <div class="max-w-4xl mx-auto">
+                <i class="fas fa-quote-left text-5xl gold-accent mb-6"></i>
+                <blockquote class="text-3xl md:text-4xl font-light mb-8 leading-relaxed">
+                    "The law is reason, free from passion. Justice is the constant and perpetual will to render to every person their due."
+                </blockquote>
+                <p class="text-xl gold-accent font-semibold">— Aristotle</p>
+                <div class="mt-12">
+                    <p class="text-lg opacity-90 italic">
+                        "My commitment is to serve justice with unwavering dedication, integrity, and compassion."
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-20 bg-white">
+        <div class="container mx-auto px-6">
+            <div class="text-center mb-12">
+                <h2 class="text-4xl font-bold mb-3" style="color: var(--navy);">Contact Information</h2>
+                <div class="section-divider"></div>
+                <p class="text-gray-600 mt-4 max-w-2xl mx-auto">
+                    I welcome opportunities to connect with legal professionals, mentors, and individuals 
+                    interested in discussing law and justice.
+                </p>
+            </div>
+            <div class="max-w-4xl mx-auto">
+                <div class="grid md:grid-cols-2 gap-8">
+                    <div class="bg-gray-50 rounded-lg p-8 shadow-lg card-hover">
+                        <h3 class="text-2xl font-bold mb-6 text-center" style="color: var(--navy);">Get In Touch</h3>
+                        <div class="space-y-4">
+                            <div class="flex items-center space-x-4">
+                                <div class="bg-navy text-white rounded-full p-3">
+                                    <i class="fas fa-envelope"></i>
+                                </div>
+                                <div>
+                                    <p class="text-sm text-gray-600">Email</p>
+                                    <p class="font-semibold" style="color: var(--navy);">thawindi99@gmail.com</p>
+                                </div>
+                            </div>
+                            
+                            <div class="flex items-center space-x-4">
+                                <div class="bg-navy text-white rounded-full p-3">
+                                    <i class="fas fa-phone"></i>
+                                </div>
+                                <div>
+                                    <p class="text-sm text-gray-600">Phone</p>
+                                    <p class="font-semibold" style="color: var(--navy);">+94 71 575 9285</p>
+                                </div>
+                            </div>
+                            
+                            <div class="flex items-center space-x-4">
+                                <div class="bg-navy text-white rounded-full p-3">
+                                    <i class="fas fa-map-marker-alt"></i>
+                                </div>
+                                <div>
+                                    <p class="text-sm text-gray-600">Location</p>
+                                    <p class="font-semibold" style="color: var(--navy);">Colombo, Sri Lanka</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="bg-gray-50 rounded-lg p-8 shadow-lg card-hover">
+                        <h3 class="text-2xl font-bold mb-6 text-center" style="color: var(--navy);">Connect Online</h3>
+                        <div class="flex justify-center space-x-6 mb-6">
+                            <a href="https://lk.linkedin.com/in/monisha-walpitagamage-89ba90222" class="bg-navy text-white rounded-full p-4 hover:bg-gold transition duration-300">
+                                <i class="fab fa-linkedin text-2xl"></i>
+                            </a>
+                            <a href="https://x.com/m_walpitagamage" class="bg-navy text-white rounded-full p-4 hover:bg-gold transition duration-300">
+                                <i class="fab fa-twitter text-2xl"></i>
+                            </a>
+                            <a href="https://www.facebook.com/monisha.walpitagamage" class="bg-navy text-white rounded-full p-4 hover:bg-gold transition duration-300">
+                                <i class="fab fa-facebook text-2xl"></i>
+                            </a>
+                        </div>
+                        <p class="text-center text-gray-600 mb-6">
+                            Follow my journey and connect on social media platforms
+                        </p>
+                        <div class="text-center">
+                            <a href="mailto:thawindi99@gmail.com" 
+                               class="inline-block bg-gold text-navy px-8 py-3 rounded-full font-semibold hover:bg-yellow-500 transition duration-300 shadow-lg">
+                                Send Message
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="hero-gradient text-white py-8">
+        <div class="container mx-auto px-6 text-center">
+            <div class="flex justify-center items-center space-x-2 mb-4">
+                <i class="fas fa-balance-scale text-2xl gold-accent"></i>
+                <span class="text-xl font-bold">Legal Portfolio</span>
+            </div>
+            <p class="text-sm opacity-75 mb-4">
+                Monisha Walpitagamage | Aspiring Civil Lawyer | Sri Lanka
+            </p>
+            <p class="text-xs opacity-60">
+                © 2025 All Rights Reserved. Built with dedication and passion for justice.
+            </p>
+        </div>
+    </footer>
+
+    <!-- Scroll to Top Button -->
+    <button id="scrollTop" class="fixed bottom-8 right-8 bg-gold text-navy p-3 rounded-full shadow-lg hover:bg-yellow-500 transition duration-300 hidden">
+        <i class="fas fa-arrow-up text-xl"></i>
+    </button>
+
+    <script>
+        // Mobile menu toggle
+        const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+        
+        mobileMenuBtn.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+
+        // Smooth scrolling for navigation links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                    // Close mobile menu if open
+                    mobileMenu.classList.add('hidden');
+                }
+            });
+        });
+
+        // Scroll to top button
+        const scrollTopBtn = document.getElementById('scrollTop');
+        
+        window.addEventListener('scroll', () => {
+            if (window.pageYOffset > 300) {
+                scrollTopBtn.classList.remove('hidden');
+            } else {
+                scrollTopBtn.classList.add('hidden');
+            }
+        });
+
+        scrollTopBtn.addEventListener('click', () => {
+            window.scrollTo({
+                top: 0,
+                behavior: 'smooth'
+            });
+        });
+
+        // Add fade-in animation on scroll
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: '0px 0px -50px 0px'
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('fade-in-up');
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('section').forEach(section => {
+            observer.observe(section);
+        });
+    </script>
+</body>
+</html>
